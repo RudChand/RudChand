@@ -35,7 +35,7 @@ status:
 
 **Code & data**
 
-![Code](https://skillicons.dev/icons?i=py,sklearn,git,github,vscode)
+![Code](https://skillicons.dev/icons?i=figma,git,github,java)
 
 **Cloud journey (exploring)**
 
