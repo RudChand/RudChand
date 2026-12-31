@@ -39,7 +39,7 @@ status:
 
 **Cloud journey (exploring)**
 
-![Cloud](https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,terraform,aws,gcp,azure)
+![Cloud](https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,terraform,aws)
 
 ### ⚡ Now Deploying
 
