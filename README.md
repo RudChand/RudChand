@@ -41,16 +41,21 @@ status:
 
 ![Cloud](https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,terraform,aws,gcp,azure)
 
-### 📊 GitHub Stats
+### ⚡ Now Deploying
 
 <div align="center">
-
-<img src="./profile/stats.svg" alt="GitHub stats" height="165" />
-<img src="./profile/top-langs.svg" alt="Top languages" height="165" />
-
-<img src="https://streak-stats.demolab.com?user=RudChand&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
+<img src="./cloud.svg" alt="Animated terminal showing Rudi's cloud learning plan" width="100%" />
 </div>
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub stats" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=RudChand&theme=tokyonight&hide_border=true" alt="GitHub streak" width="49%" />
+</p>
+<p align="center">
+  <img src="./profile/top-langs.svg" alt="Top languages" width="49%" />
+</p>
 
 ### 🗺️ Cloud Roadmap
 
