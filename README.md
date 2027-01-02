@@ -19,7 +19,7 @@ metadata:
   name: rudi
   labels:
     focus: cloud-computing
-    background: machine-learning-research
+    background: System Informations
 spec:
   interests:
     - Cloud Engineering
